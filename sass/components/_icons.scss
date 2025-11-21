@@ -1,0 +1,19 @@
+@use './../abstracts/functions' as *;
+
+.icons {
+    &_error {
+        color: color(fail, 400);
+        font-size: 4rem;
+    }
+
+    &_hello {
+        font-size: 7rem;
+        animation: waveHand infinite 1s
+    }
+
+    &_timer {
+        font-size: 3rem;
+        color: color(black, 400);
+        animation: timerIconAnimation infinite 2s;
+    }
+}

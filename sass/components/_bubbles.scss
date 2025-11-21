@@ -1,0 +1,43 @@
+@use './../abstracts/functions' as *;
+@use './../abstracts/mixins' as *;
+
+.bubble {
+    border-radius: 50%;
+    display: inline-block;
+    position: absolute;
+    z-index: -1;
+
+    &_error-one,
+    &_start-one {
+        width: 4rem;
+        height: 4rem;
+        left: 30%;
+    }
+
+    &_error-two,
+    &_start-two {
+        width: 2rem;
+        height: 2rem;
+        right: 30%;
+    }
+
+    &_error-one {
+        background: color(fail, 300, 0.1);
+        animation: errorFirstBubble 6s infinite;
+    }
+
+    &_error-two {
+        background: color(fail, 200, 0.1);
+        animation: errorSecondBubble 6s infinite;
+    }
+
+    &_start-one {
+        background: color(black, 200, 0.1);
+        animation: startFirstBubble 8s infinite;
+    }
+
+    &_start-two {
+        background: color(black, 400, 0.4);
+        animation: startSecondBubble 6s infinite;
+    }
+}

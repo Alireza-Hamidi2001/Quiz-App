@@ -1,0 +1,6 @@
+@use './../abstracts/functions' as *;
+@use './../abstracts/mixins' as *;
+
+.loader {
+    @include flex-center(center, center);
+}

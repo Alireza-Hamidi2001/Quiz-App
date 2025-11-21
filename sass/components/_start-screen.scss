@@ -1,0 +1,31 @@
+@use './../abstracts/functions' as *;
+@use './../abstracts/mixins' as *;
+
+.start-screen {
+    @include flex-center(center, center);
+    flex-direction: column;
+    gap: 2rem;
+    width: 100%;
+
+    &_button {
+        background: color(primary, 100);
+        color: color(black, 100);
+        padding: 1rem 4rem;
+        font-size: 2rem;
+        border: none;
+        text-transform: uppercase;
+        transition: all 0.2s;
+        cursor: pointer;
+        border-radius: 4px;
+        font-family: 'Coiny';
+        position: relative;
+        top: 0;
+        transition: all 0.2s;
+
+        &:hover {
+            background-color: color(primary, 600);
+            top: -4px;
+
+        }
+    }
+}

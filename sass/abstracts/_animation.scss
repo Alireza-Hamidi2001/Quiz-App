@@ -1,0 +1,97 @@
+@use './../abstracts/functions' as *;
+@use './../abstracts/mixins' as *;
+
+@keyframes timeUp {
+    0% {
+        color: color(fail, 300);
+    }
+
+    100% {
+        color: var(--color-medium);
+    }
+}
+
+@keyframes waveHand {
+    0% {
+        transform: rotate(10deg);
+    }
+
+    50% {
+        transform: rotate(0deg)
+    }
+
+    100% {
+        transform: rotate(10deg)
+    }
+}
+
+@keyframes errorFirstBubble {
+    0% {
+        top: 5rem;
+    }
+
+    50% {
+        top: 20rem;
+    }
+
+    100% {
+        top: 5rem;
+    }
+}
+
+@keyframes errorSecondBubble {
+    0% {
+        top: 5rem;
+    }
+
+    50% {
+        top: 10rem;
+    }
+
+    100% {
+        top: 5rem;
+    }
+}
+
+@keyframes startFirstBubble {
+    0% {
+        top: 15vh;
+    }
+
+    50% {
+        top: 65vh;
+    }
+
+    100% {
+        top: 15vh;
+    }
+}
+
+@keyframes startSecondBubble {
+    0% {
+        top: 20rem;
+    }
+
+    50% {
+        top: 25rem;
+    }
+
+    100% {
+        top: 20rem;
+    }
+}
+
+@keyframes timerIconAnimation {
+    0% {
+        transform: rotate(30deg);
+    }
+
+    50% {
+        transform: rotate(-30deg);
+    }
+
+
+    100% {
+        transform: rotate(30deg);
+    }
+}

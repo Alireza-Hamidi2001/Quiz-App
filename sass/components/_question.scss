@@ -1,0 +1,17 @@
+@use './../abstracts/functions' as *;
+@use './../abstracts/mixins' as *;
+
+.question {
+    padding: 2rem 4rem;
+    @include flex-center(null, null);
+    flex-direction: column;
+    width: 100%;
+    height: 70vh;
+
+    display: grid;
+    grid-template-columns: 1fr;
+
+    @include respond(tab-port) {
+        padding: 1rem 2rem;
+    }
+}

@@ -1,0 +1,114 @@
+@use './../abstracts/functions' as *;
+@use './../abstracts/mixins' as *;
+
+.btn {
+    display: block;
+    color: inherit;
+    border: 2px solid var(--color-dark);
+    background: var(--color-dark);
+    cursor: pointer;
+    border-radius: 100px;
+    transition: 0.3s;
+
+    &-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        align-items: center;
+        justify-content: center;
+        margin-top: 2rem;
+
+        & button {
+            font-size: 1.4rem;
+            letter-spacing: 1px;
+            font-family: 'Edu';
+            padding: 0.5rem 2rem;
+        }
+    }
+
+    &:not([disabled]):hover {
+        background-color: var(--color-darkest);
+    }
+
+    &[disabled]:hover {
+        cursor: not-allowed;
+    }
+
+    &-ui {
+        float: right;
+    }
+
+    &-option {
+        width: 100%;
+        text-align: center;
+        font-size: 1.8rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-style: italic;
+        padding: 1rem 2.4rem;
+
+        @include respond(tab-port) {
+            font-size: 2.4rem;
+            padding: 0.5rem;
+        }
+
+        @include respond(phone) {
+            font-size: 2.4rem;
+            padding: 0.5rem;
+        }
+
+        &:not(:last-child) {
+            margin-bottom: 0.5rem;
+        }
+
+        &:not([disabled]):hover {
+            transform: translateX(1.2rem);
+        }
+
+        &.correct {
+            background: color(primary, 200);
+            border: 2px solid color(success, 900);
+            color: color(success, 900);
+            font-weight: 900;
+        }
+
+        &.wrong {
+            background: color(primary, 800);
+            border: 2px solid color(fail, 400);
+            color: color(fail, 900);
+        }
+    }
+
+    &_timer {
+        @include flex-center(center, center);
+        flex-direction: row;
+        gap: 1rem;
+
+        @include respond(tab-port) {
+            flex-direction: column
+        }
+    }
+
+
+    &-reset,
+    &-next {
+        @include flex-center(center, center);
+        gap: 1rem;
+        height: fit-content;
+        padding: 1rem !important;
+    }
+
+    &-restart {
+        padding: 1rem 4rem;
+        font-size: 2rem;
+        margin-top: 6rem;
+        font-style: italic;
+    }
+}
+
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin-bottom: 3.2rem;
+}

@@ -1,0 +1,16 @@
+@use './../abstracts/functions' as *;
+@use './../abstracts/mixins' as *;
+
+.timer {
+    float: left;
+    font-size: 1.8rem;
+    color: var(--color-medium);
+    border: 2px solid var(--color-dark);
+    padding: 1.35rem 2.8rem;
+    border-radius: 100px;
+}
+
+.timeUp {
+    color: color(fail, 300);
+    animation: timeUp infinite 1s;
+}

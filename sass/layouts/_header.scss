@@ -1,0 +1,15 @@
+@use './../base/typography' as *;
+@use './../abstracts/mixins' as *;
+
+header {
+    background: var(--color-header);
+    padding: 1rem 4rem;
+    box-shadow: 0 0 2rem var(--color-shadow);
+    height: 12vh;
+
+    @include flex-center(space-between, center);
+
+    & img {
+        width: 17rem;
+    }
+}

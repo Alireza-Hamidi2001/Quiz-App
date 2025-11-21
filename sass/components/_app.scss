@@ -1,0 +1,8 @@
+@use './../abstracts/functions' as *;
+@use './../abstracts/mixins' as *;
+
+.app {
+    @include flex-center(center, center);
+    flex-direction: column;
+    height: 80vh;
+}
