@@ -39,5 +39,15 @@
         display: flex;
         gap: 1rem;
         cursor: pointer;
+
+        & a {
+            text-decoration: none;
+            color: #fff;
+            transition: all 0.2s;
+
+            &:hover {
+                transform: scale(1.2);
+            }
+        }
     }
 }
