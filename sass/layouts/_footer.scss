@@ -22,7 +22,7 @@
     @include respond(phone) {
         padding: 0 2rem;
         font-size: 1.8rem;
-
+        height: 4vh;
     }
 
     &_copyright {

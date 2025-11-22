@@ -12,4 +12,8 @@ header {
     & img {
         width: 17rem;
     }
+
+    @include respond(phone) {
+        height: 8vh;
+    }
 }
